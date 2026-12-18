@@ -1,0 +1,5 @@
+evwm
+src/main/*.o
+.DS_Store
+*.swp
+*.swo
